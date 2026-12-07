@@ -1,0 +1,36 @@
+# --- Local site config (copy config_template.R -> config.R and edit) ---------
+config.R
+
+# --- Restricted HCUP data: MUST NEVER be committed ---------------------------
+# Raw HCUP distribution files, SAS load programs, and any processed cases files
+# are covered by the HCUP Data Use Agreement and cannot be redistributed.
+*.asc
+*.ASC
+*.sas
+*.SAS
+*.sas7bdat
+*_cases.rds
+*_cases.csv
+/RAW/
+/data/
+
+# --- Analysis outputs --------------------------------------------------------
+/Results/
+*_analytic.csv
+*_combined.csv
+
+# --- R session / IDE cruft ---------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# --- OS cruft ----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Note: the shipped crosswalk CSVs (crosswalk/*.csv), the synthetic example,
+# and docs/ are intentionally NOT ignored -- they are part of the release.
