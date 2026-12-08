@@ -166,4 +166,4 @@ If you use this pipeline, please cite the accompanying methods paper (NYCAMH/NEC
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](LICENSE). Attribution for redistribution is in [NOTICE](NOTICE), and each source file carries the standard Apache header.
