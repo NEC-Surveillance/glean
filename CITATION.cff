@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use glean, please cite the paper in 'preferred-citation' below. Please also cite ICDPIC-R and Peterson et al. — see the Citation section of the README."
+title: "glean: an ICD-10-CM to OIICS crosswalk pipeline for agriculture, forestry, and fishing injuries in HCUP data"
+type: software
+authors:
+  - family-names: Jones
+    given-names: "L. E."
+  - family-names: Hansen-Ruiz
+    given-names: "C. S."
+  - family-names: Krupa
+    given-names: "N."
+  - family-names: Scott
+    given-names: "E."
+repository-code: "https://github.com/NEC-Surveillance/glean"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Identifying agriculture, forestry, and fishing injuries in hospital data: an updated ICD-10-CM–to–OIICS-v3 crosswalk and analytic dataset pipeline for producing analytic datasets from Healthcare Cost and Utilization Project (HCUP) records"
+  authors:
+    - family-names: Jones
+      given-names: "L. E."
+    - family-names: Hansen-Ruiz
+      given-names: "C. S."
+    - family-names: Krupa
+      given-names: "N."
+    - family-names: Scott
+      given-names: "E."
+  journal: "Injury Epidemiology: Methodology"
+  year: 2026
+  month: 12
+  notes: "Manuscript submitted December 2026."

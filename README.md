@@ -1,4 +1,4 @@
-### glean
+# glean
 
 *Identifying agriculture, forestry, and fishing (AFF) occupational injuries in HCUP data.*
 
@@ -21,7 +21,7 @@ and maintained by L. E. Jones (laura.jones\@bassett.org).
 
 --------
 
-#### ⚠️ Data security and the HCUP Data Use Agreement
+## ⚠️ Data security and the HCUP Data Use Agreement
 
 **This repository contains code only. It contains no HCUP data, and none may be added to it.**
 
@@ -37,16 +37,15 @@ What *does* ship here: the pipeline code, the two OIICS crosswalk CSVs (in [`cro
 
 ---
 
-#### Requirements
+## Requirements
 
 - **R ≥ 4.1**
 - R packages: `data.table`, `dplyr`, `tidyr`, `readr`, `stringr`, `haven`, and `icdpicr2` (injury severity scoring). The optional reporting scripts additionally use `officer`, `flextable`, `forcats`, and `scales`.
 
-Sourcing `config.R` prints which required packages are missing and the `install.packages()` call to get them. `icdpicr2` is installed from GitHub:
+Sourcing `config.R` prints which required packages are missing and the `install.packages()` call to get them. All required packages, `icdpicr2` included, are on CRAN:
 
 ```r
-# install.packages("remotes")
-remotes::install_github("ablack3/icdpicr2")
+install.packages(c("data.table", "dplyr", "tidyr", "readr", "stringr", "haven", "icdpicr2"))
 ```
 
 You do **not** need SAS. HCUP SAS load programs are read only as fixed-width layout specifications.
@@ -164,7 +163,18 @@ Case determination is read directly from the crosswalk's `Case Determination` fi
 
 ## Citation
 
-If you use this pipeline, please cite the accompanying methods paper (NYCAMH/NEC, Bassett Medical Center; CDC-NIOSH 2U54OH007542). Cost estimates use Peterson C, Xu L, Florence C. *Average medical cost of fatal and non-fatal injuries by type in the USA.* Inj Prev. 2021;27(1):24–33.
+If you use glean, please cite all three:
+
+1. **The glean pipeline paper:**
+   Jones LE, Hansen-Ruiz CS, Krupa N, Scott E. *Identifying agriculture, forestry, and fishing injuries in hospital data: an updated ICD-10-CM–to–OIICS-v3 crosswalk and analytic dataset pipeline for producing analytic datasets from Healthcare Cost and Utilization Project (HCUP) records.* Submitted to *Injury Epidemiology: Methodology*, December 2026.
+
+2. **ICDPIC-R** — injury-severity scoring (the `icdpicr2` package):
+   Clark DE, Black AW, Skavdahl DH, Hallagan LD. *Open-access programs for injury categorization using ICD-9 or ICD-10.* Inj Epidemiol. 2018;5(1):11. (Run `citation("icdpicr2")` in R for the current package reference.)
+
+3. **Peterson et al.** — attributable cost estimates:
+   Peterson C, Xu L, Florence C. *Average medical cost of fatal and non-fatal injuries by type in the USA.* Inj Prev. 2021;27(1):24–33.
+
+*Developed by the New York Center for Agricultural Medicine and Health (NYCAMH) / Northeast Center for Occupational Health and Safety (NEC) at Bassett Medical Center, Cooperstown, New York, with support from CDC-NIOSH Grant No. 2U54OH007542.*
 
 ## License
 
