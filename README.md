@@ -1,4 +1,6 @@
-### AFF HCUP Pipeline
+### glean
+
+*Identifying agriculture, forestry, and fishing (AFF) occupational injuries in HCUP data.*
 
 This is an end-to-end pipeline written in the R programming language 
 for identifying **agriculture, forestry, and fishing (AFF) occupational injuries** 
@@ -54,7 +56,7 @@ You do **not** need SAS. HCUP SAS load programs are read only as fixed-width lay
 ## Repository layout
 
 ```
-aff-hcup-pipeline/
+glean/
 ├── config_template.R        copy to config.R and edit for your machine
 ├── crosswalk/               ICD-10-CM -> OIICS crosswalk CSVs (ship with repo)
 ├── R/

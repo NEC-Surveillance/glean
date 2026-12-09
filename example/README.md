@@ -1,6 +1,6 @@
 # Synthetic end-to-end example
 
-This folder demonstrates the AFF pipeline on **entirely fabricated data**, so it runs with no HCUP license and nothing restricted on disk.
+This folder demonstrates glean on **entirely fabricated data**, so it runs with no HCUP license and nothing restricted on disk.
 
 ```sh
 Rscript example/run_example.R
