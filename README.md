@@ -174,7 +174,7 @@ If you use glean, please cite the top 3:
 3. **Peterson et al.** — attributable cost estimates:
    Peterson C, Xu L, Florence C. *Average medical cost of fatal and non-fatal injuries by type in the USA.* Inj Prev. 2021;27(1):24–33.
 
-4. **Applications paper:***
+4. **Applications paper:**
   Ding Y, Jones LE, Scott, E. 2026. *Farming injuries in New York state: injury mechanism, severity, emergency department charges and age*.
    *American Journal of Industrial Medicine*, 2026: 1-8.  DOI:  10.1002/ajim.70169
 
