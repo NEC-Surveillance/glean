@@ -163,7 +163,7 @@ Case determination is read directly from the crosswalk's `Case Determination` fi
 
 ## Citation
 
-If you use glean, please cite all three:
+If you use glean, please cite the top 3:
 
 1. **The glean pipeline paper:**
    Jones LE, Hansen-Ruiz CS, Krupa N, Scott E. *Identifying agriculture, forestry, and fishing injuries in hospital data: an updated ICD-10-CM–to–OIICS-v3 crosswalk and analytic dataset pipeline for producing analytic datasets from Healthcare Cost and Utilization Project (HCUP) records.* Submitted to *Injury Epidemiology: Methodology*, December 2026.
@@ -174,7 +174,13 @@ If you use glean, please cite all three:
 3. **Peterson et al.** — attributable cost estimates:
    Peterson C, Xu L, Florence C. *Average medical cost of fatal and non-fatal injuries by type in the USA.* Inj Prev. 2021;27(1):24–33.
 
+4. **Applications paper:***
+  Ding Y, Jones LE, Scott, E. 2026. *Farming injuries in New York state: injury mechanism, severity, emergency department charges and age*.
+   *American Journal of Industrial Medicine*, 2026: 1-8.  DOI:  10.1002/ajim.70169
+
+
 *Developed by the New York Center for Agricultural Medicine and Health (NYCAMH) / Northeast Center for Occupational Health and Safety (NEC) at Bassett Medical Center, Cooperstown, New York, with support from CDC-NIOSH Grant No. 2U54OH007542.*
+
 
 ## License
 
